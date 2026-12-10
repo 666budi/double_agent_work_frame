@@ -1,0 +1,85 @@
+# ===== 临时目录与缓存 =====
+.tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+
+# ===== 通用编译产物与依赖目录（按项目技术栈保留或增删） =====
+build/
+**/build/
+dist/
+out/
+target/
+managed_components/
+node_modules/
+.venv/
+venv/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.elf
+*.bin
+*.hex
+*.map
+
+# ===== 重型原档目录示例（只保留 README.md 索引，屏蔽原档大文件） =====
+# raw_assets/**
+# !raw_assets/**/
+# !raw_assets/**/README.md
+
+# ===== 非文本大文件（保留同目录纯文本说明/BOM/配置） =====
+*.step
+*.stp
+*.stl
+*.obj
+*.dae
+*.sldprt
+*.sldasm
+*.pcbdoc
+*.schdoc
+*.kicad_pcb
+*.kicad_sch
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.mp4
+*.avi
+*.zip
+*.rar
+*.7z
+*.tar.gz
+# 如无需 Agent 主动检索大型 PDF，可取消下一行注释（关键参数建议提炼到 .md）
+# *.pdf
+
+# ===== 数据集、日志、实验输出与模型权重 =====
+datasets/
+data/
+logs/
+outputs/
+wandb/
+runs/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+*.npy
+*.npz
+*.bag
+*.mcap
+devel/
+install/
+log/
